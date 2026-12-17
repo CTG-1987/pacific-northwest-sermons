@@ -128,7 +128,7 @@ function draw(){
   if(list.length>n){var m=el('button','more','Show more ('+(list.length-n)+' left)');m.type='button';m.addEventListener('click',function(){shown+=60;draw();});box.appendChild(m);}
 }
 incl.addEventListener('change',function(){shown=40;draw();});draw();
-var SG={"NWUPQffUQW4":["O Little Town of Bethlehem","What Child is This","Away in a Manger","Go Tell it on the Mountain","Angels We Have Heard on High","Hark the Herald Angels Sing","We Three Kings","God Rest Ye Merry Gentlemen","O Come All Ye Faithful","The First Noel","Joy to the World","Silent Night"]};
+var SG={"NWUPQffUQW4":["O Little Town of Bethlehem","What Child is This","Away in a Manger","Go Tell it on the Mountain","Angels We Have Heard on High","Hark the Herald Angels Sing","We Three Kings","God Rest Ye Merry Gentlemen","O Come All Ye Faithful","The First Noel","Joy to the World","Silent Night"],"dE_5soQx1A8":["All Creatures Of Our God and King","‘Tis So Sweet To Trust In Jesus","Lord I Need You","Ancient Words"]};
 window.PSV=function(){var inc=document.getElementById('incl'),o=ROWS.filter(function(r){return r[6]||(inc&&inc.checked);});return{label:'sermons at this church',items:PSROWS(o,{church:false,base:'../',tx:null})};};
 if(typeof draw==='function'){var _d=draw;draw=function(){_d.apply(this,arguments);window.PSR&&window.PSR();};}
 

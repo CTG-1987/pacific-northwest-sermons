@@ -174,7 +174,7 @@ incl.addEventListener('change',redraw);chs.addEventListener('change',redraw);pq.
 if(sortsel)sortsel.addEventListener('change',function(){saveSort();redraw();});
 window.addEventListener('hashchange',function(){shown=40;draw();window.scrollTo(0,0);});
 draw();
-var SG={};
+var SG={"dE_5soQx1A8":["All Creatures Of Our God and King","‘Tis So Sweet To Trust In Jesus","Lord I Need You","Ancient Words"]};
 window.PSV=function(){var s=slugAt(),pi=-1,o=[];if(s)for(var i=0;i<P.length;i++)if(P[i][1]===s){pi=i;break;}
 ROWS.forEach(function(r){if(ok(r)&&(pi<0||r[9]===pi))o.push(r);});
 return{label:pi>=0?'sermons by '+P[pi][0]:'sermons by all preachers',items:PSROWS(o,{base:'',tx:null})};};
