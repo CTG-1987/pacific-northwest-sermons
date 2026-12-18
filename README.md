@@ -2,7 +2,7 @@
 
 Sermon **metadata** archive for the Pacific Northwest Network of the Alliance of Reformed Churches (ARC): 9 churches in Washington and Idaho.
 
-- Live site: https://ctg-1987.github.io/pacific-northwest-sermons/
+- Live site: https://reformedsermonarchive.org/pacific-northwest-sermons/
 - Repo: https://github.com/CTG-1987/pacific-northwest-sermons (GitHub Pages, branch `main`, root)
 
 What is listed: title, date, preacher, scripture, link, short description, song titles and church, only as each church publishes them
